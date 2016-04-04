@@ -41,6 +41,8 @@ Tires not grippy enough - use mini z tires
 
 Upload too slow - fuck Due
 
+Add hardware battery voltage indication
+
 # Accidents
 
 3/13 - Fried an arduino because of SCR latch up.

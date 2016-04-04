@@ -39,6 +39,8 @@ Make LED dimmable
 
 Tires not grippy enough - use mini z tires
 
+Upload too slow - fuck Due
+
 # Accidents
 
 3/13 - Fried an arduino because of SCR latch up.

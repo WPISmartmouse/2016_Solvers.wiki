@@ -43,6 +43,9 @@ Upload too slow - fuck Due
 
 Add hardware battery voltage indication
 
+More indicator LEDs
+Possibly work on projector overlay of map
+
 # Accidents
 
 3/13 - Fried an arduino because of SCR latch up.

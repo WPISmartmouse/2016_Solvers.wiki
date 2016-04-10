@@ -4,4 +4,5 @@
 - grippier tire so we normally turn with encoder, and check the imu at end. if we found it horribly wrong we turn with IMU again.
 - debugger
 - more rangefinders, including some directly sideways
+- inputs & menu system for tuning parameters before a run
 

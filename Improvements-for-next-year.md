@@ -8,3 +8,5 @@
 
 - buy this http://www.amazon.com/CS-Hyde-PTFE-Mouse-Color/dp/B003DZ16X4/ref=sr_1_12?ie=UTF8&qid=1463022513&sr=8-12&keywords=teflon+tape
 
+- use magnetic encoder and better sketchy motors
+
